@@ -1,57 +1,53 @@
 # Add Your Name
 
-**English** | [Français](README.fr.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
+**English** | [Francais](README.fr.md) | [Espanol](README.es.md) | [Chinese](README.zh-CN.md) | [Japanese](README.ja.md) | [Russian](README.ru.md)
 
-Make your first open-source contribution — add your name, get merged automatically
+Your first merged pull request, guaranteed - if you follow the steps. This repo exists for exactly one purpose: getting you through the fork-branch-commit-push-PR cycle once, so the second time is not scary.
 
-## 🎉 Make your first open-source contribution
+## The steps (no shortcuts, no fear)
 
-This repo is a friendly place to practice the complete **fork → edit → pull request → merge** workflow. Your name goes on the public contributors list, forever.
+**1. Fork this repository** - the Fork button, top right.
 
-## 🪜 How it works
+**2. Clone your fork:**
 
-1. **Fork** this repository (top-right button)
-2. In your fork, edit [`Contributors.md`](Contributors.md) and add a line:
-   ```markdown
-   - [@your-username](https://github.com/your-username) — City, Country
-   ```
-3. **Commit** the change on a new branch
-4. Open a **pull request** back to this repo
-5. Our **bot merges it automatically** — welcome aboard! 🎊
+```
+git clone https://github.com/YOUR-USERNAME/add-your-name.git
+cd add-your-name
+```
 
-## 📜 Rules
+**3. Create a branch:**
 
-- Only `Contributors.md` changes are auto-merged
-- One line per person — don't remove others
-- Keep it clean & friendly
+```
+git checkout -b add-YOUR-USERNAME
+```
 
-## 🏆 Bonus
+**4. Open `CONTRIBUTORS.md`** and add one line at the bottom of the table:
 
-Merged PRs count toward your **Pull Shark** and **Open Sourcerer** achievements. This is literally free progress.
+```
+| Your Name | [@your-username](https://github.com/your-username) | Your city or country | What you are learning |
+```
 
-## 🌍 Contributors
+**5. Commit and push:**
 
-See everyone who already did it → [`Contributors.md`](Contributors.md)
+```
+git add CONTRIBUTORS.md
+git commit -m "add YOUR-USERNAME to contributors"
+git push origin add-YOUR-USERNAME
+```
 
-## 💡 What you learn doing this
+**6. Open the pull request** - GitHub will show a yellow banner on your fork. Click it, then click Create pull request. Done.
 
-1. Fork → clone → branch → commit → push → PR: the whole loop
-2. Reading a repo's contribution conventions (CONTRIBUTING.md)
-3. Handling merge conflicts (they *will* happen on a busy file)
-4. The merge notification — your first merged PR on record
+## What happens next
 
-## 🎯 Level-up path
+A maintainer (or the merge workflow) reviews it. If your line is formatted like the others, it gets merged - usually within a day. You are now an open-source contributor with a merged PR in your profile. Nobody can take that away.
 
-| After this... | Try... |
-|---|---|
-| 1 name added | Fix a real typo in any repo |
-| First merge | Claim a `good-first-issue` label |
-| 3 merges | Your first feature PR |
-| 5 merges | Maintain something small yourself |
+## Common mistakes (so you skip them)
 
----
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
+- **Editing the fork you do not have**: you cannot push to this repo directly. Fork first, always.
+- **Working on main**: use a branch. Maintainers merge branches, not main-to-main chaos.
+- **Breaking the table**: keep the pipe `|` characters aligned in count, if not in spacing.
+- **One PR per person**: the point is the exercise, not collecting lines.
 
-## License
+## Why this works
 
-MIT
+The first PR is never about the code - it is about proving to yourself that the machinery is not hostile. Everything after this one is just variations on a loop you now know. Welcome in.
