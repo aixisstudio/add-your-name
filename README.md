@@ -21,16 +21,16 @@ cd add-your-name
 git checkout -b add-YOUR-USERNAME
 ```
 
-**4. Open `CONTRIBUTORS.md`** and add one line at the bottom of the table:
+**4. Open `Contributors.md`** (exact capitalization) and add one line at the bottom of the list:
 
 ```
-| Your Name | [@your-username](https://github.com/your-username) | Your city or country | What you are learning |
+- [@your-username](https://github.com/your-username) - Your city, country
 ```
 
 **5. Commit and push:**
 
 ```
-git add CONTRIBUTORS.md
+git add Contributors.md
 git commit -m "add YOUR-USERNAME to contributors"
 git push origin add-YOUR-USERNAME
 ```
@@ -39,13 +39,14 @@ git push origin add-YOUR-USERNAME
 
 ## What happens next
 
-A maintainer (or the merge workflow) reviews it. If your line is formatted like the others, it gets merged - usually within a day. You are now an open-source contributor with a merged PR in your profile. Nobody can take that away.
+A workflow checks that your PR changes **only** `Contributors.md`, then merges it automatically within a minute. If you touch any other file it will ask you to edit your PR. Keep the change to that one file. You are now an open-source contributor with a merged PR in your profile. Nobody can take that away.
 
 ## Common mistakes (so you skip them)
 
 - **Editing the fork you do not have**: you cannot push to this repo directly. Fork first, always.
 - **Working on main**: use a branch. Maintainers merge branches, not main-to-main chaos.
-- **Breaking the table**: keep the pipe `|` characters aligned in count, if not in spacing.
+- **Wrong filename**: it is `Contributors.md`, not `CONTRIBUTORS.md` or `contributors.md`.
+- **Joining lines**: put your entry on its own new line.
 - **One PR per person**: the point is the exercise, not collecting lines.
 
 ## Why this works
